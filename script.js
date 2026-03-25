@@ -32,7 +32,7 @@ function initCardTilt() {
 // ─── Init ────────────────────────────────────────────────────────────────────
 document.addEventListener('DOMContentLoaded', () => {
     // Apply saved theme (also set by inline script in <head> to prevent FOUC)
-    applyTheme(localStorage.getItem('theme') || 'light');
+    applyTheme(localStorage.getItem('theme') || 'dark');
 
     // Theme toggle
     const themeBtn = document.getElementById('theme-toggle');
