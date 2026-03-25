@@ -511,6 +511,56 @@ main { flex: 1; padding-top: 60px; }
 
 .skill-chip:hover { border-color: var(--accent); color: var(--accent); }
 
+/* ─── Course chips ───────────────────────────────────────────────── */
+.course-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.course-chip {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.55rem 0.875rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    transition: border-color 0.2s;
+    cursor: default;
+}
+
+.course-chip--grad { border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+.course-chip--grad:hover { border-color: var(--accent); }
+.course-chip:not(.course-chip--grad):hover { border-color: var(--text-secondary); }
+
+.course-name {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.course-topics {
+    font-size: 0.72rem;
+    color: var(--text-secondary);
+    line-height: 1.45;
+}
+
+.grad-badge {
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent);
+    border-radius: 3px;
+    padding: 0.05em 0.35em;
+}
+
 /* ─── Contact ────────────────────────────────────────────────────── */
 .contact-wrap {
     max-width: 560px;
