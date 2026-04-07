@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects — Iñaki Palacios</title>
+    <script>(function(){const t=localStorage.getItem('theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="nav-logo">I<span>P</span></a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <ul class="nav-mobile-links" id="nav-mobile-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
+            <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h1>Pro<span>jects</span></h1>
+        </div>
+
+        <div class="card-grid project-grid">
+
+            <!-- Threaded Resolver -->
+            <div class="card reveal">
+                <svg width="100%" height="220" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" style="display:block">
+                    <defs>
+                        <marker id="tr-a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+                            <path d="M0,0 L6,3 L0,6 Z" fill="#C84B31" opacity="0.7"/>
+                        </marker>
+                        <marker id="tr-b" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+                            <path d="M0,0 L6,3 L0,6 Z" fill="#555"/>
+                        </marker>
+                        <pattern id="tr-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+                            <circle cx="12" cy="12" r="0.7" fill="var(--text-primary)" opacity="0.04"/>
+                        </pattern>
+                    </defs>
+                    <rect width="400" height="220" fill="url(#tr-dots)"/>
+
+                    <!-- Producer circles -->
+                    <circle cx="68" cy="60"  r="24" fill="#0e0b1c" stroke="#C84B31" stroke-width="1.2"/>
+                    <text x="68" y="56"  text-anchor="middle" fill="#C84B31" font-size="8" font-family="monospace">lookup</text>
+                    <text x="68" y="67"  text-anchor="middle" fill="#C84B31" font-size="8" font-family="monospace">T1</text>
+
+                    <circle cx="68" cy="120" r="24" fill="#0e0b1c" stroke="#C84B31" stroke-width="1.2"/>
+                    <text x="68" y="116" text-anchor="middle" fill="#C84B31" font-size="8" font-family="monospace">lookup</text>
+                    <text x="68" y="127" text-anchor="middle" fill="#C84B31" font-size="8" font-family="monospace">T2</text>
+
+                    <circle cx="68" cy="180" r="24" fill="#0e0b1c" stroke="#C84B31" stroke-width="1.2"/>
+                    <text x="68" y="176" text-anchor="middle" fill="#C84B31" font-size="8" font-family="monospace">lookup</text>
+                    <text x="68" y="187" text-anchor="middle" fill="#C84B31" font-size="8" font-family="monospace">T3</text>
+
+                    <!-- Lines: producers → buffer -->
+                    <line x1="92"  y1="66"  x2="168" y2="97"  stroke="#C84B31" stroke-width="1" opacity="0.5" marker-end="url(#tr-a)"/>
+                    <line x1="92"  y1="120" x2="168" y2="113" stroke="#C84B31" stroke-width="1" opacity="0.5" marker-end="url(#tr-a)"/>
+                    <line x1="92"  y1="174" x2="168" y2="129" stroke="#C84B31" stroke-width="1" opacity="0.5" marker-end="url(#tr-a)"/>
+
+                    <!-- Buffer -->
+                    <rect x="168" y="88" width="68" height="50" rx="5" fill="#120e20" stroke="#333" stroke-width="1.2"/>
+                    <text x="202" y="110" text-anchor="middle" fill="#777" font-size="7.5" font-family="monospace">bounded</text>
+                    <text x="202" y="121" text-anchor="middle" fill="#777" font-size="7.5" font-family="monospace">buffer</text>
+
+                    <!-- Lines: buffer → resolvers -->
+                    <line x1="236" y1="103" x2="312" y2="75"  stroke="#555" stroke-width="1" opacity="0.6" marker-end="url(#tr-b)"/>
+                    <line x1="236" y1="122" x2="312" y2="155" stroke="#555" stroke-width="1" opacity="0.6" marker-end="url(#tr-b)"/>
+
+                    <!-- Resolver circles -->
+                    <circle cx="332" cy="65"  r="24" fill="#0d0d18" stroke="#444" stroke-width="1.2"/>
+                    <text x="332" y="61"  text-anchor="middle" fill="#666" font-size="8" font-family="monospace">resolve</text>
+                    <text x="332" y="72"  text-anchor="middle" fill="#666" font-size="8" font-family="monospace">R1</text>
+
+                    <circle cx="332" cy="165" r="24" fill="#0d0d18" stroke="#444" stroke-width="1.2"/>
+                    <text x="332" y="161" text-anchor="middle" fill="#666" font-size="8" font-family="monospace">resolve</text>
+                    <text x="332" y="172" text-anchor="middle" fill="#666" font-size="8" font-family="monospace">R2</text>
+
+                    <!-- Footer label -->
+                    <text x="200" y="208" text-anchor="middle" fill="#2a2a3a" font-size="7.5" font-family="monospace">semaphore · mutex · valgrind</text>
+                </svg>
+                <div class="card-body">
+                    <div class="card-tags">
+                        <span class="tag">C</span>
+                        <span class="tag">Systems</span>
+                        <span class="tag">Concurrency</span>
+                    </div>
+                    <h3>Threaded Resolver</h3>
+                    <p>Multi-threaded DNS resolver written in C. Uses a shared bounded buffer for producer–consumer thread communication, with semaphore and mutex discipline only. Strict memory hygiene validated with Valgrind. Thread count configurable at compile time.</p>
+                </div>
+            </div>
+
+            <!-- Mancala AI -->
+            <div class="card reveal">
+                <svg width="100%" height="220" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" style="display:block">
+                    <defs>
+                        <pattern id="mc-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+                            <circle cx="12" cy="12" r="0.7" fill="var(--text-primary)" opacity="0.03"/>
+                        </pattern>
+                    </defs>
+                    <rect width="400" height="220" fill="url(#mc-dots)"/>
+
+                    <!-- Board body -->
+                    <rect x="28" y="58" width="344" height="104" rx="52" fill="#0a140a" stroke="#1a301a" stroke-width="1.5"/>
+
+                    <!-- Left store (AI score) -->
+                    <ellipse cx="60" cy="110" rx="20" ry="36" fill="#0d1a0d" stroke="#C84B31" stroke-width="1.4"/>
+                    <text x="60" y="106" text-anchor="middle" fill="#C84B31" font-size="14" font-weight="bold" font-family="monospace">14</text>
+                    <text x="60" y="118" text-anchor="middle" fill="#C84B31" font-size="7" font-family="monospace">AI</text>
+
+                    <!-- Right store (player score) -->
+                    <ellipse cx="340" cy="110" rx="20" ry="36" fill="#0d1a0d" stroke="#2a4a2a" stroke-width="1.4"/>
+                    <text x="340" y="106" text-anchor="middle" fill="#4a7a4a" font-size="14" font-weight="bold" font-family="monospace">8</text>
+                    <text x="340" y="118" text-anchor="middle" fill="#4a7a4a" font-size="7" font-family="monospace">P1</text>
+
+                    <!-- Pit positions: 6 pits across x: 98,139,180,221,262,303 -->
+                    <!-- Top row (AI pits) -->
+                    <circle cx="98"  cy="87" r="17" fill="#0c1c0c" stroke="#1e3e1e" stroke-width="1"/>
+                    <text x="98"  y="91" text-anchor="middle" fill="#3a6a3a" font-size="10" font-family="monospace">3</text>
+
+                    <circle cx="139" cy="87" r="17" fill="#0c1c0c" stroke="#1e3e1e" stroke-width="1"/>
+                    <text x="139" y="91" text-anchor="middle" fill="#3a6a3a" font-size="10" font-family="monospace">1</text>
+
+                    <circle cx="180" cy="87" r="17" fill="#0c1c0c" stroke="#1e3e1e" stroke-width="1"/>
+                    <text x="180" y="91" text-anchor="middle" fill="#3a6a3a" font-size="10" font-family="monospace">4</text>
+
+                    <circle cx="221" cy="87" r="17" fill="#0c1c0c" stroke="#C84B31" stroke-width="1.4"/>
+                    <text x="221" y="91" text-anchor="middle" fill="#C84B31" font-size="10" font-family="monospace">6</text>
+
+                    <circle cx="262" cy="87" r="17" fill="#0c1c0c" stroke="#1e3e1e" stroke-width="1"/>
+                    <text x="262" y="91" text-anchor="middle" fill="#3a6a3a" font-size="10" font-family="monospace">2</text>
+
+                    <circle cx="303" cy="87" r="17" fill="#0c1c0c" stroke="#1e3e1e" stroke-width="1"/>
+                    <text x="303" y="91" text-anchor="middle" fill="#3a6a3a" font-size="10" font-family="monospace">0</text>
+
+                    <!-- Bottom row (player pits) -->
+                    <circle cx="98"  cy="133" r="17" fill="#0c1c0c" stroke="#1e3e1e" stroke-width="1"/>
+                    <text x="98"  y="137" text-anchor="middle" fill="#3a6a3a" font-size="10" font-family="monospace">2</text>
+
+                    <circle cx="139" cy="133" r="17" fill="#0c1c0c" stroke="#1e3e1e" stroke-width="1"/>
+                    <text x="139" y="137" text-anchor="middle" fill="#3a6a3a" font-size="10" font-family="monospace">5</text>
+
+                    <circle cx="180" cy="133" r="17" fill="#0c1c0c" stroke="#1e3e1e" stroke-width="1"/>
+                    <text x="180" y="137" text-anchor="middle" fill="#3a6a3a" font-size="10" font-family="monospace">3</text>
+
+                    <circle cx="221" cy="133" r="17" fill="#0c1c0c" stroke="#1e3e1e" stroke-width="1"/>
+                    <text x="221" y="137" text-anchor="middle" fill="#3a6a3a" font-size="10" font-family="monospace">4</text>
+
+                    <circle cx="262" cy="133" r="17" fill="#0c1c0c" stroke="#1e3e1e" stroke-width="1"/>
+                    <text x="262" y="137" text-anchor="middle" fill="#3a6a3a" font-size="10" font-family="monospace">1</text>
+
+                    <circle cx="303" cy="133" r="17" fill="#0c1c0c" stroke="#1e3e1e" stroke-width="1"/>
+                    <text x="303" y="137" text-anchor="middle" fill="#3a6a3a" font-size="10" font-family="monospace">3</text>
+
+                    <text x="200" y="207" text-anchor="middle" fill="#1a2e1a" font-size="7.5" font-family="monospace">minimax · alpha-beta · 100% win rate</text>
+                </svg>
+                <div class="card-body">
+                    <div class="card-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">AI</span>
+                        <span class="tag">Minimax</span>
+                    </div>
+                    <h3>Mancala AI</h3>
+                    <p>Full Mancala implementation in Python with PvP and PvE modes. The AI uses minimax search and achieves a 100% win rate against human opponents. Game logic and search tree are cleanly separated.</p>
+                </div>
+            </div>
+
+            <!-- Housing Data Modeling -->
+            <div class="card reveal">
+                <svg width="100%" height="220" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" style="display:block">
+                    <defs>
+                        <pattern id="hd-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+                            <circle cx="12" cy="12" r="0.7" fill="var(--text-primary)" opacity="0.03"/>
+                        </pattern>
+                    </defs>
+                    <rect width="400" height="220" fill="url(#hd-dots)"/>
+
+                    <!-- Axes -->
+                    <line x1="44" y1="14" x2="44"  y2="188" stroke="#222" stroke-width="1"/>
+                    <line x1="44" y1="188" x2="386" y2="188" stroke="#222" stroke-width="1"/>
+
+                    <!-- Axis tick marks -->
+                    <line x1="44" y1="58"  x2="40" y2="58"  stroke="#222" stroke-width="1"/>
+                    <line x1="44" y1="103" x2="40" y2="103" stroke="#222" stroke-width="1"/>
+                    <line x1="44" y1="148" x2="40" y2="148" stroke="#222" stroke-width="1"/>
+                    <line x1="130" y1="188" x2="130" y2="192" stroke="#222" stroke-width="1"/>
+                    <line x1="216" y1="188" x2="216" y2="192" stroke="#222" stroke-width="1"/>
+                    <line x1="302" y1="188" x2="302" y2="192" stroke="#222" stroke-width="1"/>
+
+                    <!-- Axis labels -->
+                    <text x="36"  y="62"  text-anchor="end" fill="#2a3040" font-size="7" font-family="monospace">600k</text>
+                    <text x="36"  y="107" text-anchor="end" fill="#2a3040" font-size="7" font-family="monospace">400k</text>
+                    <text x="36"  y="152" text-anchor="end" fill="#2a3040" font-size="7" font-family="monospace">200k</text>
+                    <text x="200" y="202" text-anchor="middle" fill="#2a3040" font-size="7" font-family="monospace">sq ft  ·  bedrooms  ·  location</text>
+                    <text x="16"  y="110" text-anchor="middle" fill="#2a3040" font-size="7" font-family="monospace" transform="rotate(-90,16,110)">price ($)</text>
+
+                    <!-- Regression line (accent) -->
+                    <line x1="58" y1="178" x2="378" y2="24" stroke="#C84B31" stroke-width="1.6" opacity="0.85"/>
+
+                    <!-- Residual lines (dim, vertical from point to line) -->
+                    <!-- line formula: y = 178 - (178-24)/(378-58) * (x-58) = 178 - 0.48125*(x-58) -->
+                    <line x1="70"  y1="172" x2="70"  y2="166" stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+                    <line x1="95"  y1="166" x2="95"  y2="154" stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+                    <line x1="118" y1="152" x2="118" y2="162" stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+                    <line x1="140" y1="140" x2="140" y2="126" stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+                    <line x1="162" y1="130" x2="162" y2="144" stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+                    <line x1="183" y1="120" x2="183" y2="108" stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+                    <line x1="205" y1="109" x2="205" y2="122" stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+                    <line x1="224" y1="100" x2="224" y2="88"  stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+                    <line x1="247" y1="89"  x2="247" y2="100" stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+                    <line x1="268" y1="79"  x2="268" y2="66"  stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+                    <line x1="290" y1="69"  x2="290" y2="80"  stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+                    <line x1="312" y1="58"  x2="312" y2="46"  stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+                    <line x1="334" y1="48"  x2="334" y2="60"  stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+                    <line x1="358" y1="36"  x2="358" y2="44"  stroke="#C84B31" stroke-width="0.7" opacity="0.25"/>
+
+                    <!-- Scatter points (grey) -->
+                    <circle cx="70"  cy="172" r="3" fill="#445" opacity="0.85"/>
+                    <circle cx="95"  cy="154" r="3" fill="#445" opacity="0.85"/>
+                    <circle cx="118" cy="162" r="3" fill="#445" opacity="0.85"/>
+                    <circle cx="140" cy="126" r="3" fill="#445" opacity="0.85"/>
+                    <circle cx="162" cy="144" r="3" fill="#445" opacity="0.85"/>
+                    <circle cx="183" cy="108" r="3" fill="#445" opacity="0.85"/>
+                    <circle cx="205" cy="122" r="3" fill="#445" opacity="0.85"/>
+                    <circle cx="224" cy="88"  r="3" fill="#445" opacity="0.85"/>
+                    <circle cx="247" cy="100" r="3" fill="#445" opacity="0.85"/>
+                    <circle cx="268" cy="66"  r="3" fill="#445" opacity="0.85"/>
+                    <circle cx="290" cy="80"  r="3" fill="#445" opacity="0.85"/>
+                    <circle cx="312" cy="46"  r="3" fill="#445" opacity="0.85"/>
+                    <circle cx="334" cy="60"  r="3" fill="#445" opacity="0.85"/>
+                    <circle cx="358" cy="44"  r="3" fill="#445" opacity="0.85"/>
+                    <!-- A few outliers -->
+                    <circle cx="155" cy="105" r="3" fill="#334" opacity="0.6"/>
+                    <circle cx="260" cy="110" r="3" fill="#334" opacity="0.6"/>
+                    <circle cx="320" cy="80"  r="3" fill="#334" opacity="0.6"/>
+
+                    <!-- RMSE badge -->
+                    <rect x="298" y="150" width="80" height="26" rx="4" fill="#100a08" stroke="#C84B31" stroke-width="1"/>
+                    <text x="338" y="162" text-anchor="middle" fill="#C84B31" font-size="8" font-weight="bold" font-family="monospace">RMSE ↓ 20%</text>
+                    <text x="338" y="172" text-anchor="middle" fill="#5a3030" font-size="7" font-family="monospace">Cook County</text>
+                </svg>
+                <div class="card-body">
+                    <div class="card-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">ML</span>
+                        <span class="tag">Regression</span>
+                    </div>
+                    <h3>Housing Data Modeling</h3>
+                    <p>Linear regression model predicting housing prices from Cook County data. Analyzed residuals, engineered additional features, and iterated on the model — ultimately reducing RMSE by 20%.</p>
+                </div>
+            </div>
+
+            <!-- MultiSig Wallet -->
+            <div class="card reveal">
+                <svg width="100%" height="220" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" style="display:block">
+                    <defs>
+                        <marker id="ms-a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+                            <path d="M0,0 L6,3 L0,6 Z" fill="#C84B31" opacity="0.7"/>
+                        </marker>
+                        <marker id="ms-b" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+                            <path d="M0,0 L6,3 L0,6 Z" fill="#333"/>
+                        </marker>
+                        <pattern id="ms-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+                            <circle cx="12" cy="12" r="0.7" fill="var(--text-primary)" opacity="0.03"/>
+                        </pattern>
+                    </defs>
+                    <rect width="400" height="220" fill="url(#ms-dots)"/>
+
+                    <!-- Address rows -->
+                    <!-- Row 1: authorized + approved -->
+                    <rect x="24" y="46" width="148" height="28" rx="4" fill="#0f0d1c" stroke="#2a2840" stroke-width="1"/>
+                    <text x="36" y="64" fill="#555" font-size="8.5" font-family="monospace">0x1a2b...c3d4</text>
+                    <circle cx="158" cy="60" r="7" fill="#0e1e0e" stroke="#2a6a2a" stroke-width="1"/>
+                    <text x="158" y="64" text-anchor="middle" fill="#4a9a4a" font-size="8">✓</text>
+
+                    <!-- Row 2: authorized + approved -->
+                    <rect x="24" y="96" width="148" height="28" rx="4" fill="#0f0d1c" stroke="#2a2840" stroke-width="1"/>
+                    <text x="36" y="114" fill="#555" font-size="8.5" font-family="monospace">0x5e6f...a7b8</text>
+                    <circle cx="158" cy="110" r="7" fill="#0e1e0e" stroke="#2a6a2a" stroke-width="1"/>
+                    <text x="158" y="114" text-anchor="middle" fill="#4a9a4a" font-size="8">✓</text>
+
+                    <!-- Row 3: authorized, not approved -->
+                    <rect x="24" y="146" width="148" height="28" rx="4" fill="#0f0d1c" stroke="#2a2840" stroke-width="1"/>
+                    <text x="36" y="164" fill="#333" font-size="8.5" font-family="monospace">0x9c0d...e1f2</text>
+                    <circle cx="158" cy="160" r="7" fill="#1a0e0e" stroke="#4a2020" stroke-width="1"/>
+                    <text x="158" y="164" text-anchor="middle" fill="#6a3030" font-size="8">✗</text>
+
+                    <!-- k-of-n label -->
+                    <text x="108" y="194" text-anchor="middle" fill="#1e1c30" font-size="8" font-family="monospace">2-of-3 authorization</text>
+
+                    <!-- Lines to lock -->
+                    <line x1="180" y1="60"  x2="258" y2="105" stroke="#C84B31" stroke-width="1" opacity="0.6" marker-end="url(#ms-a)"/>
+                    <line x1="180" y1="110" x2="258" y2="110" stroke="#C84B31" stroke-width="1" opacity="0.6" marker-end="url(#ms-a)"/>
+                    <line x1="180" y1="160" x2="258" y2="117" stroke="#333"   stroke-width="1" opacity="0.5" marker-end="url(#ms-b)"/>
+
+                    <!-- Lock icon -->
+                    <rect x="262" y="86" width="52" height="48" rx="6" fill="#100e20" stroke="#C84B31" stroke-width="1.4"/>
+                    <rect x="274" y="74" width="28" height="20" rx="14" fill="none" stroke="#C84B31" stroke-width="1.4"/>
+                    <circle cx="288" cy="110" r="5" fill="#C84B31" opacity="0.9"/>
+                    <line x1="288" y1="115" x2="288" y2="122" stroke="#C84B31" stroke-width="1.5"/>
+
+                    <!-- EXECUTE label -->
+                    <text x="288" y="148" text-anchor="middle" fill="#555" font-size="7.5" font-family="monospace">EXECUTE</text>
+
+                    <!-- Arrow out -->
+                    <line x1="314" y1="110" x2="370" y2="110" stroke="#C84B31" stroke-width="1" opacity="0.5" marker-end="url(#ms-a)"/>
+                    <text x="372" y="107" fill="#333" font-size="7.5" font-family="monospace">ETH</text>
+                </svg>
+                <div class="card-body">
+                    <div class="card-tags">
+                        <span class="tag">Solidity</span>
+                        <span class="tag">Web3</span>
+                        <span class="tag">Smart Contract</span>
+                    </div>
+                    <h3>MultiSig Wallet</h3>
+                    <p>Multi-signature smart contract wallet in Solidity. Supports k-of-n authorization — funds can only be sent once at least k of n authorized addresses have approved the transaction. Any authorized address can propose or authorize payments; anyone can trigger execution once the threshold is met.</p>
+                </div>
+            </div>
+
+            <!-- ERC-20 Token -->
+            <div class="card reveal">
+                <svg width="100%" height="220" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" style="display:block">
+                    <defs>
+                        <pattern id="erc-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+                            <circle cx="12" cy="12" r="0.7" fill="var(--text-primary)" opacity="0.03"/>
+                        </pattern>
+                        <linearGradient id="erc-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#C84B31" stop-opacity="0.15"/>
+                            <stop offset="100%" stop-color="#C84B31" stop-opacity="0.02"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="400" height="220" fill="url(#erc-dots)"/>
+
+                    <!-- Glow behind diamond -->
+                    <ellipse cx="200" cy="105" rx="68" ry="68" fill="url(#erc-glow)"/>
+
+                    <!-- Ethereum diamond (simplified) -->
+                    <!-- Upper half -->
+                    <polygon points="200,30 248,100 200,78 152,100" fill="#1a0e0a" stroke="#C84B31" stroke-width="1.4" stroke-linejoin="round"/>
+                    <!-- Lower half -->
+                    <polygon points="200,180 248,100 200,122 152,100" fill="#120a08" stroke="#C84B31" stroke-width="1.4" stroke-linejoin="round" opacity="0.75"/>
+                    <!-- Center band -->
+                    <polygon points="152,100 200,78 248,100 200,122" fill="#1e1008" stroke="#C84B31" stroke-width="0.8" stroke-linejoin="round" opacity="0.9"/>
+
+                    <!-- ERC-20 label -->
+                    <text x="200" y="104" text-anchor="middle" fill="#C84B31" font-size="9" font-weight="bold" font-family="monospace">ERC-20</text>
+
+                    <!-- Contract address -->
+                    <rect x="60" y="192" width="280" height="18" rx="3" fill="#0a100d" stroke="#1a2a20" stroke-width="1"/>
+                    <text x="200" y="204" text-anchor="middle" fill="#2a5a3a" font-size="7.5" font-family="monospace">0xeAdF...E036 · Sepolia testnet</text>
+
+                    <!-- Feature labels -->
+                    <text x="88"  y="148" text-anchor="middle" fill="#1e3a28" font-size="8" font-family="monospace">non-reducing</text>
+                    <text x="88"  y="158" text-anchor="middle" fill="#1e3a28" font-size="8" font-family="monospace">transfers</text>
+
+                    <text x="312" y="148" text-anchor="middle" fill="#1e3a28" font-size="8" font-family="monospace">open</text>
+                    <text x="312" y="158" text-anchor="middle" fill="#1e3a28" font-size="8" font-family="monospace">minting</text>
+
+                    <!-- Connector lines to diamond -->
+                    <line x1="130" y1="143" x2="163" y2="115" stroke="#1e3a28" stroke-width="0.8" opacity="0.5"/>
+                    <line x1="270" y1="143" x2="237" y2="115" stroke="#1e3a28" stroke-width="0.8" opacity="0.5"/>
+                </svg>
+                <div class="card-body">
+                    <div class="card-tags">
+                        <span class="tag">Solidity</span>
+                        <span class="tag">ERC-20</span>
+                        <span class="tag">Ethereum</span>
+                    </div>
+                    <h3>ERC-20 Token</h3>
+                    <p>Custom ERC-20 token deployed on Ethereum Sepolia testnet. Transfers are constrained so they cannot reduce the sender's balance or allowance — inspired by the 2018 $LOVE token. Includes open minting to bootstrap distribution.</p>
+                    <a href="https://sepolia.etherscan.io/token/0xeAdFd24Db7cD303fB53B2137D28D65A45b59E036" target="_blank" class="card-ext-link">View on Etherscan ↗</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="https://www.linkedin.com/in/lucpalacios/" target="_blank">LinkedIn</a>
+            <a href="https://www.instagram.com/inaki.fpv/" target="_blank">Instagram</a>
+        </div>
+        <p>&copy; 2025 Luc Palacios</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

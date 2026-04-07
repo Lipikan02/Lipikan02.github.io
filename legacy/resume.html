@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume — Iñaki Palacios</title>
+    <script>(function(){const t=localStorage.getItem('theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="nav-logo">I<span>P</span></a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html" class="active">Resume</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <ul class="nav-mobile-links" id="nav-mobile-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
+            <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h1>Resu<span>me</span></h1>
+        </div>
+
+        <div class="resume-wrap">
+
+            <section class="resume-section">
+                <p class="resume-section-title">Education</p>
+
+                <div class="timeline-item">
+                    <h3>University of Colorado Boulder</h3>
+                    <p class="timeline-meta"><span style="color:var(--accent)">B.A. Computer Science</span> · Minor in International Affairs &nbsp;·&nbsp; Aug 2022 – Dec 2026 &nbsp;·&nbsp; <span style="color:var(--accent)">GPA 3.7</span></p>
+                    <div class="course-grid">
+                        <div class="course-chip">
+                            <span class="course-name">Operating Systems</span>
+                            <span class="course-topics">multi-threading, scheduling, virtual memory</span>
+                        </div>
+                        <div class="course-chip">
+                            <span class="course-name">Algorithms</span>
+                            <span class="course-topics">sorting, recursion, divide &amp; conquer, dynamic programming</span>
+                        </div>
+                        <div class="course-chip">
+                            <span class="course-name">Intro Artificial Intelligence</span>
+                            <span class="course-topics">Bayesian networks, minimax</span>
+                        </div>
+                        <div class="course-chip">
+                            <span class="course-name">Principles of Programming Languages</span>
+                            <span class="course-topics">higher-order functions, functional programming</span>
+                        </div>
+                        <div class="course-chip">
+                            <span class="course-name">Intro to Data Science</span>
+                            <span class="course-topics">probability theory, statistical simulation, linear regression</span>
+                        </div>
+                        <div class="course-chip course-chip--grad">
+                            <span class="course-name">Blockchain &amp; Cryptocurrency <span class="grad-badge">grad</span></span>
+                            <span class="course-topics">ERC-20 tokens, Solidity, multi-sig wallets, smart contract deployment</span>
+                        </div>
+                        <div class="course-chip course-chip--grad">
+                            <span class="course-name">Computer Vision <span class="grad-badge">grad</span></span>
+                            <span class="course-topics">CNNs, ViT, GANs, Transformers · Roboflow, Ultralytics, SAM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Universidad de Navarra</h3>
+                    <p class="timeline-meta">Study Abroad — Applied Management &nbsp;·&nbsp; Sep 2023 – May 2024 &nbsp;·&nbsp; Pamplona, Spain</p>
+                    <ul>
+                        <li>Project-based learning environment</li>
+                        <li>General Management Tools, Communication, Accounting &amp; Finance</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Front Range Community College</h3>
+                    <p class="timeline-meta">Associate in Science &nbsp;·&nbsp; Sep 2018 – May 2022</p>
+                    <ul>
+                        <li>Enrolled at age 14; completed high school requirements through college coursework</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="resume-section">
+                <p class="resume-section-title">Experience</p>
+
+                <div class="timeline-item">
+                    <h3>Camp Counselor — Laughing Coyote Project</h3>
+                    <p class="timeline-meta">Longmont, CO &nbsp;·&nbsp; Summers 2016 – 2019</p>
+                    <ul>
+                        <li>Supervised and guided groups of middle school students during outdoor survival activities</li>
+                        <li>Designed nature-based activities to build environmental awareness</li>
+                        <li>Collaborated with staff to plan daily schedules and special events</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="resume-section">
+                <p class="resume-section-title">Technical Skills</p>
+                <div class="skills-grid">
+                    <div class="skill-chip">C++</div>
+                    <div class="skill-chip">Python</div>
+                    <div class="skill-chip">C</div>
+                    <div class="skill-chip">Scala</div>
+                    <div class="skill-chip">HTML / CSS</div>
+                    <div class="skill-chip">Excel / VBA</div>
+                    <div class="skill-chip">Claude Code</div>
+                    <div class="skill-chip">Solidity</div>
+                    <div class="skill-chip">Google Workspace</div>
+                </div>
+            </section>
+
+            <section class="resume-section">
+                <p class="resume-section-title">Languages</p>
+                <div class="skills-grid">
+                    <div class="skill-chip">English — Fluent</div>
+                    <div class="skill-chip">Spanish — Fluent</div>
+                    <div class="skill-chip">French — Conversational</div>
+                    <div class="skill-chip">Arabic — Initiating</div>
+                </div>
+            </section>
+
+            <section class="resume-section">
+                <p class="resume-section-title">Additional</p>
+                <div class="timeline-item">
+                    <h3>Honors &amp; Certifications</h3>
+                    <p class="timeline-meta"></p>
+                    <ul>
+                        <li>Private tutor — 8th grade math and Spanish</li>
+                        <li>Panther Pride Award — role model player on BHS Varsity Soccer</li>
+                        <li>NOLS Wilderness First Aid — CPR &amp; Epinephrine Auto-injector certified</li>
+                    </ul>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="https://www.linkedin.com/in/lucpalacios/" target="_blank">LinkedIn</a>
+            <a href="https://www.instagram.com/inaki.fpv/" target="_blank">Instagram</a>
+        </div>
+        <p>&copy; 2025 Luc Palacios</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

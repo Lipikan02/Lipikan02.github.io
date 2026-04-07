@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Iñaki Palacios</title>
+    <script>(function(){const t=localStorage.getItem('theme')||'dark';document.documentElement.setAttribute('data-theme',t);})();</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="nav-logo">I<span>P</span></a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <ul class="nav-mobile-links" id="nav-mobile-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="hobbies.html">Hobbies</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
+            <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h1>Get in <span>touch</span></h1>
+        </div>
+
+        <div class="contact-wrap">
+            <p>Open to internship opportunities, collaborations, and interesting conversations.</p>
+
+            <div class="contact-list">
+                <div class="contact-item">
+                    <span class="contact-item-icon">📍</span>
+                    <div>
+                        <p class="contact-item-label">Location</p>
+                        <p class="contact-item-value">Boulder, CO</p>
+                    </div>
+                </div>
+
+                <a href="mailto:kindlipr@gmail.com" class="contact-item">
+                    <span class="contact-item-icon">✉️</span>
+                    <div>
+                        <p class="contact-item-label">Email</p>
+                        <p class="contact-item-value">kindlipr@gmail.com</p>
+                    </div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/lucpalacios/" target="_blank" class="contact-item">
+                    <span class="contact-item-icon">💼</span>
+                    <div>
+                        <p class="contact-item-label">LinkedIn</p>
+                        <p class="contact-item-value">lucpalacios</p>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/inaki.fpv/" target="_blank" class="contact-item">
+                    <span class="contact-item-icon">📸</span>
+                    <div>
+                        <p class="contact-item-label">Instagram</p>
+                        <p class="contact-item-value">@inaki.fpv</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="contact-download">
+                <a href="InakiCV.pdf" download="InakiCV.pdf" class="btn btn-primary">Download CV</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="https://www.linkedin.com/in/lucpalacios/" target="_blank">LinkedIn</a>
+            <a href="https://www.instagram.com/inaki.fpv/" target="_blank">Instagram</a>
+        </div>
+        <p>&copy; 2025 Luc Palacios</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
